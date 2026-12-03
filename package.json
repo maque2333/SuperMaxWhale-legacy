@@ -5,7 +5,13 @@
   "license": "MIT",
   "author": "maque2333",
   "type": "module",
-  "files": ["cordis.patch.yml", "node_modules", "README.md", "LICENSE"],
+  "files": [
+    "cordis.patch.yml",
+    "node_modules",
+    "README.md",
+    "LICENSE",
+    "THIRD-PARTY-NOTICES.md"
+  ],
   "dependencies": {
     "dsh-ui-router-mode": "0.2.0",
     "dsh-ui-superagent-entry": "1.2.0",
@@ -20,10 +26,29 @@
     "dsh-ui-superagent-window",
     "dsh-ui-worker-plans"
   ],
-  "dsh": { "bundle": { "patch": "./cordis.patch.yml" } },
-  "engines": { "node": ">=22", "dsh": ">=0.2.1 <0.3.0" },
-  "repository": { "type": "git", "url": "git+https://github.com/maque2333/dsh-supermaxwhale-router.git" },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  },
+  "engines": {
+    "node": ">=22",
+    "dsh": ">=0.2.1 <0.3.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/maque2333/dsh-supermaxwhale-router.git"
+  },
   "homepage": "https://github.com/maque2333/dsh-supermaxwhale-router#readme",
-  "bugs": { "url": "https://github.com/maque2333/dsh-supermaxwhale-router/issues" },
-  "keywords": ["dsh", "deepseek-harness", "plugin", "ui", "supermaxwhale", "router"]
+  "bugs": {
+    "url": "https://github.com/maque2333/dsh-supermaxwhale-router/issues"
+  },
+  "keywords": [
+    "dsh",
+    "deepseek-harness",
+    "plugin",
+    "ui",
+    "supermaxwhale",
+    "router"
+  ]
 }
